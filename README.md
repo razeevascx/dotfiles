@@ -1,6 +1,7 @@
+<div align="center">
+   
 # WINDOWS DOTFILES
 
-<div align="center">
 _Streamlined Windows Development Environment Configuration_
 
 
