@@ -1,12 +1,13 @@
+<div align="center">
+   
 # WINDOWS DOTFILES
 
 _Streamlined Windows Development Environment Configuration_
 
-<div align="center">
 
 ![Last Commit](https://img.shields.io/github/last-commit/razeevascx/dotfiles?label=last%20commit&color=blue&style=flat-square)
 ![PowerShell](https://img.shields.io/badge/powershell-100%25-blue?style=flat-square)
-![License](https://img.shields.io/badge/license-MIT-green?style=flat-square)
+
 
 **Built with the tools and technologies:**
 
