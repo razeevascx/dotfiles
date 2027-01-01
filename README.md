@@ -1,103 +1,161 @@
-# Dotfiles for macOS, Linux and Windows
+<div align="center">
 
-All three setups use Bun, Starship and the same VS Code settings, extensions and tasks.
-The Dev and Build tasks run the corresponding package scripts with `bun run --bun`.
+# DOTFILES
 
-![Starship prompt](assets/starship.png)
+*Keep your terminal and editor familiar across macOS, Linux and Windows.*
 
-The [Ghostty palette](.config/ghostty/config.ghostty) is shared across platforms.
+![Last commit](https://img.shields.io/github/last-commit/razeevascx/dotfiles?style=for-the-badge&logo=git&logoColor=D9E0EE&labelColor=1E202B&color=8ad7eb)
+![Languages](https://img.shields.io/github/languages/count/razeevascx/dotfiles?style=for-the-badge&logo=git&logoColor=D9E0EE&labelColor=1E202B&color=86dbd7)
 
-## macOS
+**Built with**
 
-Install Homebrew and make sure `brew` and `git` are on your PATH.
-Keep the checkout in a permanent location because setup links files into it.
+![Git](https://img.shields.io/badge/Git-1E202B?style=for-the-badge&logo=git&logoColor=F03C2E)
+![Homebrew](https://img.shields.io/badge/Homebrew-1E202B?style=for-the-badge&logo=homebrew&logoColor=FBB040)
+![Starship](https://img.shields.io/badge/Starship-1E202B?style=for-the-badge&logo=starship&logoColor=DD0B78)
+![tmux](https://img.shields.io/badge/tmux-1E202B?style=for-the-badge&logo=tmux&logoColor=1BB91F)
+![Bun](https://img.shields.io/badge/Bun-1E202B?style=for-the-badge&logo=bun&logoColor=000000)
+
+</div>
+
+## Overview
+
+These dotfiles help developers bring the same Git, terminal and VS Code preferences to a new machine. Each platform has its own installer, so you can set up a fresh workstation or apply just the configuration to an existing one.
+
+## Features
+
+- **Shared VS Code tasks** — Run project development and build scripts with Bun on all three platforms.
+- **Terminal sessions** — Keep work running in tmux on macOS and Linux, with mouse support and 50,000 lines of scrollback.
+- **Local preferences** — Keep Git identity and personal shell settings outside the checkout.
+- **Backups and diagnostics** — Recover replaced files from timestamped backups and check your setup with `doctor`.
+
+## Starship preview
+
+![Starship shell prompt](assets/starship.png)
+
+## Tech stack
+
+| Platform | Installation | Shell and terminal |
+| --- | --- | --- |
+| macOS | Bash and Homebrew | Zsh, Starship, Ghostty, tmux |
+| Linux | Bash and APT, DNF or pacman | Zsh, Starship, tmux, optional Ghostty |
+| Windows | PowerShell and WinGet | PowerShell 7, Starship, Windows Terminal |
+
+## Getting started
+
+**1. Clone the repository with Git**
 
 ```sh
 git clone https://github.com/razeevascx/dotfiles.git
-cd dotfiles
-./macos/setup.sh
 ```
 
-Setup installs the packages in [Brewfile](macos/Brewfile) and the shared VS Code
-extensions. It installs Ghostty if needed and links your Zsh, Starship, Ghostty, tmux and VS Code
-configuration to this checkout. The Ghostty config is linked at `~/.config/ghostty/config.ghostty`.
-Open a new terminal and select Hack Nerd Font Mono for prompt icons.
-Put personal shell settings in `~/.zshrc.local`. If you already had a
-`.zshrc`, review the backup for settings you want to keep.
-
-Start a session with `tmux`. Setup links [tmux.conf](.config/tmux/tmux.conf)
-to `~/.config/tmux/tmux.conf`. The config enables mouse support and keeps
-50,000 lines of scrollback. Press `Ctrl-b` followed by `%` to split side by side,
-`"` to split top and bottom, or `c` to create a window in the current directory.
-
-## Linux
-
-Run setup as your usual user from a permanent checkout. It uses sudo for
-system packages on Debian and Ubuntu (APT), Fedora (DNF), or Arch (pacman).
+**2. Enter the checkout**
 
 ```sh
-git clone https://github.com/razeevascx/dotfiles.git
 cd dotfiles
-./linux/setup.sh
-exec zsh
 ```
 
-Setup installs Git, GitHub CLI, Zsh, tmux, Python and supporting utilities.
-If Starship or Bun is missing, it downloads and runs the corresponding
-installer from `starship.rs` or `bun.sh` under your account. The default
-login shell stays unchanged.
+**3. Choose a setup mode**
 
-Linux shares the macOS Zsh, Starship, Ghostty and tmux configs. Ghostty
-and VS Code are optional. Setup links their configs under `~/.config` and
-installs extensions only when the `code` command is available. For prompt
-icons, select a Nerd Font in your terminal.
+Run only the command for your platform. Both installation modes can replace existing files. Configuration-only mode requires Git and skips package and extension installation.
 
-## Windows
+| Platform | Full setup | Configuration only | Read-only check |
+| --- | --- | --- | --- |
+| macOS | `./macos/setup.sh` | `./macos/setup.sh --config-only` | `./macos/setup.sh doctor` |
+| Linux | `./linux/setup.sh` | `./linux/setup.sh --config-only` | `./linux/setup.sh doctor` |
+| Windows | `.\win\setup.ps1` | `.\win\setup.ps1 -ConfigOnly` | `.\win\setup.ps1 -Doctor` |
 
-Review [the app list](win/application/packages.json) before installing. Full setup
-imports the entire list through WinGet, accepts package and source agreements,
-installs VS Code extensions and PowerShell modules, and sets PowerShell 7 as
-the Windows Terminal default.
+Keep the checkout in a permanent location on macOS and Linux. Setup links files into it, so edits in the checkout affect your local configuration. Windows copies files instead. Rerun configuration-only setup after pulling Windows changes.
 
-From a checkout, run this in an administrator PowerShell window.
+### macOS
 
-```powershell
-.\win\setup.ps1
-```
+Full setup requires Homebrew and Git on your PATH. It installs the [Brewfile](macos/Brewfile) packages and [VS Code extensions](shared/vscode/extensions.txt). Open a new terminal and select Hack Nerd Font Mono for prompt icons.
 
-To install the published main branch without a checkout, run the following
-in administrator PowerShell. This downloads and executes the installer from GitHub.
+Setup links the [shared Zsh profile](.config/zsh/.zshrc) to `~/.zshrc`. It loads `~/.zshrc.local` for personal settings. The optional Apple Silicon profile below has its own startup files.
+
+### Linux
+
+Run setup as your regular user. It uses sudo for system packages on Debian and Ubuntu (APT), Fedora (DNF) or Arch (pacman). If Starship or Bun is missing, setup downloads and runs its installer from `starship.rs` or `bun.sh` under your account.
+
+Ghostty and VS Code are optional. Setup links their configs under `~/.config` and installs extensions only when `code` is available. Run `exec zsh` to use the shared profile in your current terminal. Setup leaves your login shell unchanged.
+
+### Windows
+
+Review the [WinGet app list](win/application/packages.json) before running full setup in an administrator PowerShell window. It imports the entire list, accepts package and source agreements, installs VS Code extensions and PowerShell modules, and sets PowerShell 7 as the Windows Terminal default. Restart Windows Terminal afterward.
+
+**Alternative installation without a checkout**
+
+This command downloads and executes the [installer](win/install.ps1) from GitHub in administrator PowerShell. It extracts the published `main` branch into a temporary directory.
 
 ```powershell
 irm "https://raw.githubusercontent.com/razeevascx/dotfiles/main/win/install.ps1" | iex
 ```
 
-The installer uses a temporary directory. Windows copies the configuration
-files, so rerun setup after pulling changes. Restart Windows Terminal after setup.
+### Git identity and verification
 
-## Git identity
+**Set your local identity if needed**
 
-Setup adds an include to your global Git config and leaves your existing
-credentials and identity in place. To set machine-specific values, run these
-commands with your own details in Zsh or PowerShell.
+Setup adds an include to your global Git configuration. Substitute your name and email below to keep them in a separate file on this machine.
 
 ```sh
 git config --file "$HOME/.gitconfig.local" user.name "Your Name"
 git config --file "$HOME/.gitconfig.local" user.email "you@example.com"
 ```
 
-## Maintenance
+Run the read-only check for your platform from the table above. It checks required commands, managed files and Git identity.
 
-Run these commands from the checkout. Configuration-only mode requires Git,
-skips package and extension installation, and still replaces managed files.
-Doctor checks commands, configuration files and Git identity without installing anything.
+## Usage
 
-| Task | macOS | Linux | Windows |
-| --- | --- | --- | --- |
-| Apply configuration only | `./macos/setup.sh --config-only` | `./linux/setup.sh --config-only` | `.\win\setup.ps1 -ConfigOnly` |
-| Check setup | `./macos/setup.sh doctor` | `./linux/setup.sh doctor` | `.\win\setup.ps1 -Doctor` |
+### Optional macOS Zsh profile
 
-Setup moves replaced files to timestamped directories under
-`~/.dotfiles-backups/`. To restore a file, move the managed copy or symlink
-aside and move the saved file back to its original location. Windows backups
-use the source paths from the repository to distinguish the two settings files.
+The [macOS profile](macos/.zshrc) assumes Homebrew lives at `/opt/homebrew`. It sets the default cask app directory to `~/Applications` and loads [Catppuccin Mocha styles](macos/.zshstyle). Its [.zshenv](macos/.zshenv) sets XDG defaults while preserving existing values.
+
+**Install the extra dependencies after full macOS setup**
+
+```sh
+brew install fzf zoxide zsh-completions zsh-autosuggestions zsh-syntax-highlighting
+```
+
+**Try the profile in a separate shell from the repository root**
+
+```sh
+ZDOTDIR="$PWD/macos" zsh -i
+```
+
+Run `exit` to return to your original shell. Zsh may write a completion cache named `.zcompdump` in `macos/`.
+
+| Command or key | Action |
+| --- | --- |
+| `Ctrl-R` | Search shell history with fzf |
+| `z dotfiles` | Jump to a previously visited directory with Zoxide |
+| `zi` | Pick a directory interactively |
+| `pico README.md` | Open Pico with terminal colors, mouse support and cut-to-end-of-line behavior |
+
+The profile applies the Pico alias to `nano` only when both commands resolve to the same executable. Pico does not read GNU Nano’s `.nanorc`.
+
+### tmux on macOS and Linux
+
+Start a named session in your project directory.
+
+```sh
+tmux new -s work
+```
+
+Press `Ctrl-b`, release it, then press the key below. The [tmux configuration](.config/tmux/tmux.conf) opens new windows and splits in the active pane’s directory and uses the [Ghostty palette](.config/ghostty/config.ghostty).
+
+| Key | Action |
+| --- | --- |
+| `%` | Split side by side |
+| `"` | Split top and bottom |
+| `c` | Create a window |
+| Arrow keys | Switch panes |
+| `d` | Detach and leave the session running |
+
+Reconnect with `tmux attach -t work`.
+
+### VS Code
+
+In a project with matching package scripts, open **Tasks → Run Task** and choose **Start Dev Server** or **Build**. The [shared tasks](shared/vscode/tasks.json) run `bun run --bun dev` and `bun run --bun build` respectively.
+
+### Restore a backup
+
+Setup saves replaced files under `~/.dotfiles-backups/`. Find the timestamped directory for the setup run, move the current file or symlink aside, then move the saved file back to its original location. On Windows, backup paths mirror repository paths to distinguish the two `settings.json` files.
