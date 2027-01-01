@@ -4,9 +4,10 @@
         {
             "label": "Start Dev Server",
             "type": "shell",
-            "command": "npm",
+            "command": "bun",
             "args": [
                 "run",
+                "--bun",
                 "dev"
             ],
             "problemMatcher": [],
@@ -23,25 +24,14 @@
         {
             "label": "Build",
             "type": "shell",
-            "command": "npm",
+            "command": "bun",
             "args": [
                 "run",
+                "--bun",
                 "build"
             ],
             "problemMatcher": [],
             "group": "build"
-        },
-        {
-            "label": "Test",
-            "type": "shell",
-            "command": "npm",
-            "args": [
-                "test"
-            ],
-            "group": {
-                "kind": "test",
-                "isDefault": true
-            }
         }
     ]
 }

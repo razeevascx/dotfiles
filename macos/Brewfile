@@ -1,0 +1,10 @@
+brew "git"
+brew "gh"
+brew "starship"
+brew "tmux"
+tap "oven-sh/bun"
+brew "oven-sh/bun/bun"
+brew "python"
+cask "visual-studio-code"
+cask "font-hack-nerd-font"
+cask "ghostty" unless File.directory?("/Applications/Ghostty.app")

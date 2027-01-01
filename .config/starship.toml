@@ -13,7 +13,6 @@ $git_status\
 $c\
 $rust\
 $golang\
-$nodejs\
 $bun\
 $php\
 $java\
@@ -86,11 +85,6 @@ format = '[[ $symbol $branch ](fg:crust bg:yellow)]($style)'
 [git_status]
 style = "bg:yellow"
 format = '[[($all_status$ahead_behind )](fg:crust bg:yellow)]($style)'
-
-[nodejs]
-symbol = ""
-style = "bg:green"
-format = '[[ $symbol( $version) ](fg:crust bg:green)]($style)'
 
 [bun]
 symbol = ""

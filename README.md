@@ -1,175 +1,103 @@
-<div align="center">
-   
-# WINDOWS DOTFILES
+# Dotfiles for macOS, Linux and Windows
 
-_Streamlined Windows Development Environment Configuration_
+All three setups use Bun, Starship and the same VS Code settings, extensions and tasks.
+The Dev and Build tasks run the corresponding package scripts with `bun run --bun`.
 
+![Starship prompt](assets/starship.png)
 
-![Last Commit](https://img.shields.io/github/last-commit/razeevascx/dotfiles?label=last%20commit&color=blue&style=flat-square)
-![PowerShell](https://img.shields.io/badge/powershell-100%25-blue?style=flat-square)
+The [Ghostty palette](.config/ghostty/config.ghostty) is shared across platforms.
 
+## macOS
 
-**Built with the tools and technologies:**
+Install Homebrew and make sure `brew` and `git` are on your PATH.
+Keep the checkout in a permanent location because setup links files into it.
 
-![PowerShell](https://img.shields.io/badge/-PowerShell-blue?style=flat-square&logo=powershell&logoColor=white)
-![Windows Terminal](https://img.shields.io/badge/-Windows%20Terminal-black?style=flat-square&logo=windows-terminal)
-![VS Code](https://img.shields.io/badge/-VS%20Code-blue?style=flat-square&logo=visual-studio-code)
-![Starship](https://img.shields.io/badge/-Starship-orange?style=flat-square&logo=starship)
+```sh
+git clone https://github.com/razeevascx/dotfiles.git
+cd dotfiles
+./macos/setup.sh
+```
 
-![Git](https://img.shields.io/badge/-Git-red?style=flat-square&logo=git&logoColor=white)
-![Node.js](https://img.shields.io/badge/-Node.js-green?style=flat-square&logo=node.js&logoColor=white)
-![Python](https://img.shields.io/badge/-Python-yellow?style=flat-square&logo=python&logoColor=black)
-![Docker](https://img.shields.io/badge/-Docker-blue?style=flat-square&logo=docker&logoColor=white)
+Setup installs the packages in [Brewfile](macos/Brewfile) and the shared VS Code
+extensions. It installs Ghostty if needed and links your Zsh, Starship, Ghostty, tmux and VS Code
+configuration to this checkout. The Ghostty config is linked at `~/.config/ghostty/config.ghostty`.
+Open a new terminal and select Hack Nerd Font Mono for prompt icons.
+Put personal shell settings in `~/.zshrc.local`. If you already had a
+`.zshrc`, review the backup for settings you want to keep.
 
-</div>
+Start a session with `tmux`. Setup links [tmux.conf](.config/tmux/tmux.conf)
+to `~/.config/tmux/tmux.conf`. The config enables mouse support and keeps
+50,000 lines of scrollback. Press `Ctrl-b` followed by `%` to split side by side,
+`"` to split top and bottom, or `c` to create a window in the current directory.
 
-## Project Overview
+## Linux
 
-Windows Dotfiles is an automated configuration system that transforms a fresh Windows development environment into a fully-equipped, personalized workspace. Designed for developers who want consistent tooling across machines, it eliminates manual setup time and ensures reproducible development environments with a single command.
+Run setup as your usual user from a permanent checkout. It uses sudo for
+system packages on Debian and Ubuntu (APT), Fedora (DNF), or Arch (pacman).
 
-## Key Features
+```sh
+git clone https://github.com/razeevascx/dotfiles.git
+cd dotfiles
+./linux/setup.sh
+exec zsh
+```
 
-- **One-Command Setup** - Complete environment configuration with automated PowerShell script
-- **Developer-Focused Tooling** - Pre-configured VS Code, Windows Terminal, and essential development tools
-- **Automated Application Management** - Installs 25+ development applications via winget package manager
-- **Custom Shell Experience** - Starship prompt with Git integration and enhanced PowerShell profile
-- **Consistent Configuration** - Synchronized settings across VS Code, terminal, and development tools
-- **Easy Customization** - Modular configuration files for personalized development preferences
+Setup installs Git, GitHub CLI, Zsh, tmux, Python and supporting utilities.
+If Starship or Bun is missing, it downloads and runs the corresponding
+installer from `starship.rs` or `bun.sh` under your account. The default
+login shell stays unchanged.
 
-## Visual Demo
+Linux shares the macOS Zsh, Starship, Ghostty and tmux configs. Ghostty
+and VS Code are optional. Setup links their configs under `~/.config` and
+installs extensions only when the `code` command is available. For prompt
+icons, select a Nerd Font in your terminal.
 
-### Starship Prompt Experience
+## Windows
 
-![Starship Prompt](starship.png)
+Review [the app list](win/application/packages.json) before installing. Full setup
+imports the entire list through WinGet, accepts package and source agreements,
+installs VS Code extensions and PowerShell modules, and sets PowerShell 7 as
+the Windows Terminal default.
 
-_Custom Starship prompt configuration showing Git status, directory information, and enhanced terminal experience._
+From a checkout, run this in an administrator PowerShell window.
 
-## Technology Stack
+```powershell
+.\win\setup.ps1
+```
 
-- **Shell Environment:** PowerShell, Windows Terminal, Starship prompt
-- **Editor:** VS Code with 70+ curated extensions
-- **Development Tools:** Git, Node.js, Python, Docker, Java JDK
-- **Package Management:** Winget, npm, Chocolatey
-- **Configuration:** JSON, TOML, PowerShell scripts
+To install the published main branch without a checkout, run the following
+in administrator PowerShell. This downloads and executes the installer from GitHub.
 
-## Installation & Setup
+```powershell
+irm "https://raw.githubusercontent.com/razeevascx/dotfiles/main/win/install.ps1" | iex
+```
 
-### Prerequisites
+The installer uses a temporary directory. Windows copies the configuration
+files, so rerun setup after pulling changes. Restart Windows Terminal after setup.
 
-- Windows 10/11 with PowerShell 5.1 or later
-- Administrator privileges for installation
-- Internet connection for downloading packages
+## Git identity
 
-### Setup
+Setup adds an include to your global Git config and leaves your existing
+credentials and identity in place. To set machine-specific values, run these
+commands with your own details in Zsh or PowerShell.
 
-⚠️ **Important:** The installation scripts require Administrator privileges. Make sure to run PowerShell as Administrator.
+```sh
+git config --file "$HOME/.gitconfig.local" user.name "Your Name"
+git config --file "$HOME/.gitconfig.local" user.email "you@example.com"
+```
 
-1. **Open PowerShell as Administrator**
+## Maintenance
 
-   - Right-click on PowerShell and select "Run as Administrator"
+Run these commands from the checkout. Configuration-only mode requires Git,
+skips package and extension installation, and still replaces managed files.
+Doctor checks commands, configuration files and Git identity without installing anything.
 
-2. **Run Installation Command**
+| Task | macOS | Linux | Windows |
+| --- | --- | --- | --- |
+| Apply configuration only | `./macos/setup.sh --config-only` | `./linux/setup.sh --config-only` | `.\win\setup.ps1 -ConfigOnly` |
+| Check setup | `./macos/setup.sh doctor` | `./linux/setup.sh doctor` | `.\win\setup.ps1 -Doctor` |
 
-   ```powershell
-   irm "https://raw.githubusercontent.com/razeevascx/dotfiles/main/win/install.ps1" | iex
-   ```
-
-3. **Installation Process**
-   The script will automatically:
-
-   - Download configuration files from the repository
-   - Remove any existing dotfiles installation
-   - Extract files to `%USERPROFILE%\dotfiles`
-   - Run the setup script
-
-4. **Post-Installation Configuration**
-
-   ```powershell
-   # Configure Git with your credentials
-   git config --global user.name "Your Name"
-   git config --global user.email "your@email.com"
-   ```
-
-5. **Verify Installation**
-   - Restart your terminal to apply new settings
-   - Open VS Code to install extensions automatically
-   - Check Starship prompt configuration
-
-### What Gets Configured
-
-#### Development Environment
-
-- **Windows Terminal** - Custom color schemes, fonts, and key bindings
-- **VS Code** - 70+ extensions, settings, tasks, and snippets
-- **PowerShell Profile** - Aliases, functions, and enhanced command history
-- **Starship Prompt** - Git status, directory info, and execution time
-
-#### Installed Applications
-
-The configuration includes these essential development tools:
-
-**Development Tools:**
-
-- Git, GitHub Desktop
-- Node.js (LTS), Python 3.13
-- Docker Desktop
-- Java JDK (21, 23), XAMPP
-
-**Editors & IDEs:**
-
-- Visual Studio Code
-- IntelliJ IDEA Community
-- JetBrains WebStorm
-- JetBrains Toolbox
-
-**Terminal & Shell:**
-
-- Windows Terminal
-- Starship prompt
-- JetBrains Mono Nerd Font
-
-**Utilities:**
-
-- Postman, Notion
-- Microsoft Teams, Office
-- Quick Share, Warp Terminal
-
-### Troubleshooting
-
-If you encounter issues during installation:
-
-1. **Administrator Rights** - Ensure PowerShell is running as Administrator
-2. **Network Issues** - Check internet connection for package downloads
-3. **Installation Conflicts** - Close applications that might lock configuration files
-4. **Script Execution Policy** - Run `Set-ExecutionPolicy RemoteSigned` if needed
-5. **Package Installation Failures** - Some packages may require manual installation
-
-For detailed error messages, check the PowerShell console output during installation.
-
-## Customization
-
-Modify these configuration files to personalize your environment:
-
-- **`win/terminal/settings.json`** - Windows Terminal appearance and behavior
-- **`vscode/settings.json`** - VS Code editor preferences and workspace settings
-- **`vscode/extensions.txt`** - VS Code extensions list (one per line)
-- **`starship.toml`** - Shell prompt configuration and styling
-- **`win/application/packages.json`** - Application installation list via winget
-
-### Adding VS Code Extensions
-
-To add new extensions:
-
-1. Open `vscode/extensions.txt`
-2. Add extension identifier (e.g., `ms-python.python`)
-3. Save and re-run setup script
-
-### Modifying Application List
-
-To customize installed applications:
-
-1. Edit `win/application/packages.json`
-2. Add/remove package identifiers from the Packages array
-3. Use `winget search <app-name>` to find package identifiers
-
----
+Setup moves replaced files to timestamped directories under
+`~/.dotfiles-backups/`. To restore a file, move the managed copy or symlink
+aside and move the saved file back to its original location. Windows backups
+use the source paths from the repository to distinguish the two settings files.

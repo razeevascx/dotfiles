@@ -10,7 +10,7 @@ $time\
 $git\
 $git_branch\
 $git_status\
-$nodejs\
+$bun\
 $c\
 $rust\
 [ ](bg:#5C78FF)\
@@ -110,8 +110,8 @@ disabled = true
 [line_break]
 disabled = false
 
-[nodejs]
-symbol = ""
+[bun]
+symbol = ""
 style = "bg:#212736"
 format = '[[ $symbol ($version) ](fg:#769ff0 bg:#212736)]($style)'
 disabled=false

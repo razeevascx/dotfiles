@@ -1,0 +1,60 @@
+name: Validate dotfiles
+on: [push, pull_request]
+
+permissions:
+  contents: read
+
+jobs:
+  macos:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - run: |
+          bash -n macos/setup.sh
+          bash -n shared/setup.sh
+          zsh -n .config/zsh/.zshrc
+          ruby -c macos/Brewfile
+      - name: Parse configuration files
+        shell: python
+        run: |
+          import json
+          import re
+          import tomllib
+          from pathlib import Path
+
+          for folder in (".config", "shared", "macos", "linux", "win"):
+              for path in Path(folder).rglob("*"):
+                  if path.suffix == ".toml":
+                      tomllib.loads(path.read_text(encoding="utf-8"))
+                  elif path.suffix == ".json":
+                      text = path.read_text(encoding="utf-8")
+                      if path == Path("shared/vscode/settings.json"):
+                          text = re.sub(r"^[ \t]*//.*", "", text, flags=re.MULTILINE)
+                      json.loads(text)
+  linux:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check Linux scripts and configuration links
+        run: |
+          bash -n linux/setup.sh
+          bash -n shared/setup.sh
+          export HOME="$(mktemp -d)"
+          ./linux/setup.sh --config-only
+          test -L "$HOME/.config/Code/User/settings.json"
+          test -L "$HOME/.config/tmux/tmux.conf"
+  windows:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check PowerShell syntax
+        shell: powershell
+        run: |
+          Get-ChildItem win/*.ps1 | ForEach-Object {
+            $errors = $null
+            [void][System.Management.Automation.Language.Parser]::ParseFile($_.FullName, [ref]$null, [ref]$errors)
+            if ($errors) { throw ($errors -join [Environment]::NewLine) }
+          }

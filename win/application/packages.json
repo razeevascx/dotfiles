@@ -30,7 +30,7 @@
           "PackageIdentifier": "Google.QuickShare"
         },
         {
-          "PackageIdentifier": "OpenJS.NodeJS.LTS"
+          "PackageIdentifier": "Oven-sh.Bun"
         },
         {
           "PackageIdentifier": "Starship.Starship"
@@ -76,7 +76,7 @@
           "PackageIdentifier": "Postman.Postman"
         },
         {
-          "PackageIdentifier": "Schniz.fnm"
+          "PackageIdentifier": "Microsoft.PowerShell"
         },
         {
           "PackageIdentifier": "JetBrains.Toolbox"
