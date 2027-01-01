@@ -32,6 +32,104 @@ These dotfiles help developers bring the same Git, terminal and VS Code preferen
 
 ![Starship shell prompt](assets/starship.png)
 
+## Wallpapers
+
+All 70 wallpapers are 1672 × 941 PNGs. Setup leaves your desktop background unchanged.
+
+### Monochrome
+
+| Silver Willow | Low Tide | Winter Lines | Midnight Library |
+| :---: | :---: | :---: | :---: |
+| ![Silver Willow](assets/wallpapers/monochrome/silver-willow.png) | ![Low Tide](assets/wallpapers/monochrome/low-tide.png) | ![Winter Lines](assets/wallpapers/monochrome/winter-lines.png) | ![Midnight Library](assets/wallpapers/monochrome/midnight-library.png) |
+
+| North Face | Orbit Garden | Ash City | Black Sand |
+| :---: | :---: | :---: | :---: |
+| ![North Face](assets/wallpapers/monochrome/north-face.png) | ![Orbit Garden](assets/wallpapers/monochrome/orbit-garden.png) | ![Ash City](assets/wallpapers/monochrome/ash-city.png) | ![Black Sand](assets/wallpapers/monochrome/black-sand.png) |
+
+| Black Spires | High Watch | Lunar Transit | Last Ferry |
+| :---: | :---: | :---: | :---: |
+| ![Black Spires](assets/wallpapers/monochrome/black-spires.png) | ![High Watch](assets/wallpapers/monochrome/high-watch.png) | ![Lunar Transit](assets/wallpapers/monochrome/lunar-transit.png) | ![Last Ferry](assets/wallpapers/monochrome/last-ferry.png) |
+
+### Ink and steel
+
+| Sword Rain | Iron Lotus | Reed Wind | Forge |
+| :---: | :---: | :---: | :---: |
+| ![Sword Rain](assets/wallpapers/ink-and-steel/sword-rain.png) | ![Iron Lotus](assets/wallpapers/ink-and-steel/iron-lotus.png) | ![Reed Wind](assets/wallpapers/ink-and-steel/reed-wind.png) | ![Forge](assets/wallpapers/ink-and-steel/forge.png) |
+
+| Snow Gate | Steel Wing | Pine Blade | Crimson Helm |
+| :---: | :---: | :---: | :---: |
+| ![Snow Gate](assets/wallpapers/ink-and-steel/snow-gate.png) | ![Steel Wing](assets/wallpapers/ink-and-steel/steel-wing.png) | ![Pine Blade](assets/wallpapers/ink-and-steel/pine-blade.png) | ![Crimson Helm](assets/wallpapers/ink-and-steel/crimson-helm.png) |
+
+| Ronin | Bamboo Steel | Red Thread | Inkfall |
+| :---: | :---: | :---: | :---: |
+| ![Ronin](assets/wallpapers/ink-and-steel/ronin.png) | ![Bamboo Steel](assets/wallpapers/ink-and-steel/bamboo-steel.png) | ![Red Thread](assets/wallpapers/ink-and-steel/red-thread.png) | ![Inkfall](assets/wallpapers/ink-and-steel/inkfall.png) |
+
+### Print and pixels
+
+| Crossgrid | Night Shoal | Lo Fi Hill | Soft Reset |
+| :---: | :---: | :---: | :---: |
+| ![Crossgrid](assets/wallpapers/print-and-pixels/crossgrid.png) | ![Night Shoal](assets/wallpapers/print-and-pixels/night-shoal.png) | ![Lo Fi Hill](assets/wallpapers/print-and-pixels/lo-fi-hill.png) | ![Soft Reset](assets/wallpapers/print-and-pixels/soft-reset.png) |
+
+| Signal Tower | Dot Matrix | Arcade Rain | Solar Press |
+| :---: | :---: | :---: | :---: |
+| ![Signal Tower](assets/wallpapers/print-and-pixels/signal-tower.png) | ![Dot Matrix](assets/wallpapers/print-and-pixels/dot-matrix.png) | ![Arcade Rain](assets/wallpapers/print-and-pixels/arcade-rain.png) | ![Solar Press](assets/wallpapers/print-and-pixels/solar-press.png) |
+
+| Cloud Static | Terminal Peak | Ghost Signal | Whitecap |
+| :---: | :---: | :---: | :---: |
+| ![Cloud Static](assets/wallpapers/print-and-pixels/cloud-static.png) | ![Terminal Peak](assets/wallpapers/print-and-pixels/terminal-peak.png) | ![Ghost Signal](assets/wallpapers/print-and-pixels/ghost-signal.png) | ![Whitecap](assets/wallpapers/print-and-pixels/whitecap.png) |
+
+### Electric blue
+
+| Blue Hour | Cobalt Spill | Silent Circuit | Deep Blue |
+| :---: | :---: | :---: | :---: |
+| ![Blue Hour](assets/wallpapers/electric-blue/blue-hour.png) | ![Cobalt Spill](assets/wallpapers/electric-blue/cobalt-spill.png) | ![Silent Circuit](assets/wallpapers/electric-blue/silent-circuit.png) | ![Deep Blue](assets/wallpapers/electric-blue/deep-blue.png) |
+
+### Light and shadow
+
+| Courtyard | Green Glass | Birch Avenue | Sunblind |
+| :---: | :---: | :---: | :---: |
+| ![Courtyard](assets/wallpapers/light-and-shadow/courtyard.png) | ![Green Glass](assets/wallpapers/light-and-shadow/green-glass.png) | ![Birch Avenue](assets/wallpapers/light-and-shadow/birch-avenue.png) | ![Sunblind](assets/wallpapers/light-and-shadow/sunblind.png) |
+
+| Floodlight | Aperture | Lantern Wake | Greenhouse |
+| :---: | :---: | :---: | :---: |
+| ![Floodlight](assets/wallpapers/light-and-shadow/floodlight.png) | ![Aperture](assets/wallpapers/light-and-shadow/aperture.png) | ![Lantern Wake](assets/wallpapers/light-and-shadow/lantern-wake.png) | ![Greenhouse](assets/wallpapers/light-and-shadow/greenhouse.png) |
+
+| Night Drive | Chrome Drift | Eclipse | Paper Giants |
+| :---: | :---: | :---: | :---: |
+| ![Night Drive](assets/wallpapers/light-and-shadow/night-drive.png) | ![Chrome Drift](assets/wallpapers/light-and-shadow/chrome-drift.png) | ![Eclipse](assets/wallpapers/light-and-shadow/eclipse.png) | ![Paper Giants](assets/wallpapers/light-and-shadow/paper-giants.png) |
+
+### Jade and water
+
+| Lotus Passage | Willow Tea | Fern Creek | Sea Breeze |
+| :---: | :---: | :---: | :---: |
+| ![Lotus Passage](assets/wallpapers/jade-and-water/lotus-passage.png) | ![Willow Tea](assets/wallpapers/jade-and-water/willow-tea.png) | ![Fern Creek](assets/wallpapers/jade-and-water/fern-creek.png) | ![Sea Breeze](assets/wallpapers/jade-and-water/sea-breeze.png) |
+
+| Meadow Bend | Root Spiral | Rain Garden | Firefly Ferry |
+| :---: | :---: | :---: | :---: |
+| ![Meadow Bend](assets/wallpapers/jade-and-water/meadow-bend.png) | ![Root Spiral](assets/wallpapers/jade-and-water/root-spiral.png) | ![Rain Garden](assets/wallpapers/jade-and-water/rain-garden.png) | ![Firefly Ferry](assets/wallpapers/jade-and-water/firefly-ferry.png) |
+
+### Catppuccin Mocha
+
+| Moonrise | Orbital |
+| :---: | :---: |
+| ![Moonrise](assets/wallpapers/catppuccin-mocha/moonrise.png) | ![Orbital](assets/wallpapers/catppuccin-mocha/orbital.png) |
+
+| Rain Stop | Tidal |
+| :---: | :---: |
+| ![Rain Stop](assets/wallpapers/catppuccin-mocha/rain-stop.png) | ![Tidal](assets/wallpapers/catppuccin-mocha/tidal.png) |
+
+| Night Bloom | Switchback |
+| :---: | :---: |
+| ![Night Bloom](assets/wallpapers/catppuccin-mocha/night-bloom.png) | ![Switchback](assets/wallpapers/catppuccin-mocha/switchback.png) |
+
+| After Hours | Dune |
+| :---: | :---: |
+| ![After Hours](assets/wallpapers/catppuccin-mocha/after-hours.png) | ![Dune](assets/wallpapers/catppuccin-mocha/dune.png) |
+
+| Koi | Quiet Snow |
+| :---: | :---: |
+| ![Koi](assets/wallpapers/catppuccin-mocha/koi.png) | ![Quiet Snow](assets/wallpapers/catppuccin-mocha/quiet-snow.png) |
+
 ## Tech stack
 
 | Platform | Installation | Shell and terminal |
