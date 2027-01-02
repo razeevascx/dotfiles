@@ -34,7 +34,7 @@ These dotfiles help developers bring the same Git, terminal and VS Code preferen
 
 ## Wallpapers
 
-All 70 wallpapers are 1672 × 941 PNGs. Setup leaves your desktop background unchanged.
+All 140 wallpapers are 1672 × 941 PNGs. Setup leaves your desktop background unchanged.
 
 ### Monochrome
 
@@ -50,6 +50,14 @@ All 70 wallpapers are 1672 × 941 PNGs. Setup leaves your desktop background unc
 | :---: | :---: | :---: | :---: |
 | ![Black Spires](assets/wallpapers/monochrome/black-spires.png) | ![High Watch](assets/wallpapers/monochrome/high-watch.png) | ![Lunar Transit](assets/wallpapers/monochrome/lunar-transit.png) | ![Last Ferry](assets/wallpapers/monochrome/last-ferry.png) |
 
+| Vanishing Pier | Lone Balloon | Night Shift | Salt Flats | White Mane |
+| :---: | :---: | :---: | :---: | :---: |
+| ![Vanishing Pier](assets/wallpapers/monochrome/vanishing-pier.png) | ![Lone Balloon](assets/wallpapers/monochrome/lone-balloon.png) | ![Night Shift](assets/wallpapers/monochrome/night-shift.png) | ![Salt Flats](assets/wallpapers/monochrome/salt-flats.png) | ![White Mane](assets/wallpapers/monochrome/white-mane.png) |
+
+| Tower Blocks | Storm Chaser | Quiet Orbit | Fog Bell | Ice Fleet |
+| :---: | :---: | :---: | :---: | :---: |
+| ![Tower Blocks](assets/wallpapers/monochrome/tower-blocks.png) | ![Storm Chaser](assets/wallpapers/monochrome/storm-chaser.png) | ![Quiet Orbit](assets/wallpapers/monochrome/quiet-orbit.png) | ![Fog Bell](assets/wallpapers/monochrome/fog-bell.png) | ![Ice Fleet](assets/wallpapers/monochrome/ice-fleet.png) |
+
 ### Ink and steel
 
 | Sword Rain | Iron Lotus | Reed Wind | Forge |
@@ -63,6 +71,14 @@ All 70 wallpapers are 1672 × 941 PNGs. Setup leaves your desktop background unc
 | Ronin | Bamboo Steel | Red Thread | Inkfall |
 | :---: | :---: | :---: | :---: |
 | ![Ronin](assets/wallpapers/ink-and-steel/ronin.png) | ![Bamboo Steel](assets/wallpapers/ink-and-steel/bamboo-steel.png) | ![Red Thread](assets/wallpapers/ink-and-steel/red-thread.png) | ![Inkfall](assets/wallpapers/ink-and-steel/inkfall.png) |
+
+| Wolf Banner | Blacksmith Moon | Tiger Pass | Raven Guard | Winding Wall |
+| :---: | :---: | :---: | :---: | :---: |
+| ![Wolf Banner](assets/wallpapers/ink-and-steel/wolf-banner.png) | ![Blacksmith Moon](assets/wallpapers/ink-and-steel/blacksmith-moon.png) | ![Tiger Pass](assets/wallpapers/ink-and-steel/tiger-pass.png) | ![Raven Guard](assets/wallpapers/ink-and-steel/raven-guard.png) | ![Winding Wall](assets/wallpapers/ink-and-steel/winding-wall.png) |
+
+| Arrow Flight | Cloud Dragon | Stone Sentinel | Paper Duel | Broken Fan |
+| :---: | :---: | :---: | :---: | :---: |
+| ![Arrow Flight](assets/wallpapers/ink-and-steel/arrow-flight.png) | ![Cloud Dragon](assets/wallpapers/ink-and-steel/cloud-dragon.png) | ![Stone Sentinel](assets/wallpapers/ink-and-steel/stone-sentinel.png) | ![Paper Duel](assets/wallpapers/ink-and-steel/paper-duel.png) | ![Broken Fan](assets/wallpapers/ink-and-steel/broken-fan.png) |
 
 ### Print and pixels
 
@@ -78,11 +94,27 @@ All 70 wallpapers are 1672 × 941 PNGs. Setup leaves your desktop background unc
 | :---: | :---: | :---: | :---: |
 | ![Cloud Static](assets/wallpapers/print-and-pixels/cloud-static.png) | ![Terminal Peak](assets/wallpapers/print-and-pixels/terminal-peak.png) | ![Ghost Signal](assets/wallpapers/print-and-pixels/ghost-signal.png) | ![Whitecap](assets/wallpapers/print-and-pixels/whitecap.png) |
 
+| Bit Valley | Newsprint Orbit | Neon Laundry | Moth Study | Beach Cartridge |
+| :---: | :---: | :---: | :---: | :---: |
+| ![Bit Valley](assets/wallpapers/print-and-pixels/bit-valley.png) | ![Newsprint Orbit](assets/wallpapers/print-and-pixels/newsprint-orbit.png) | ![Neon Laundry](assets/wallpapers/print-and-pixels/neon-laundry.png) | ![Moth Study](assets/wallpapers/print-and-pixels/moth-study.png) | ![Beach Cartridge](assets/wallpapers/print-and-pixels/beach-cartridge.png) |
+
+| Halftone Rush | Little Port | Tape Loop | Cosmic Cowboy | Blue Heron |
+| :---: | :---: | :---: | :---: | :---: |
+| ![Halftone Rush](assets/wallpapers/print-and-pixels/halftone-rush.png) | ![Little Port](assets/wallpapers/print-and-pixels/little-port.png) | ![Tape Loop](assets/wallpapers/print-and-pixels/tape-loop.png) | ![Cosmic Cowboy](assets/wallpapers/print-and-pixels/cosmic-cowboy.png) | ![Blue Heron](assets/wallpapers/print-and-pixels/blue-heron.png) |
+
 ### Electric blue
 
 | Blue Hour | Cobalt Spill | Silent Circuit | Deep Blue |
 | :---: | :---: | :---: | :---: |
 | ![Blue Hour](assets/wallpapers/electric-blue/blue-hour.png) | ![Cobalt Spill](assets/wallpapers/electric-blue/cobalt-spill.png) | ![Silent Circuit](assets/wallpapers/electric-blue/silent-circuit.png) | ![Deep Blue](assets/wallpapers/electric-blue/deep-blue.png) |
+
+| Ion Bloom | Cold Fusion | Glacial Vault | Ray Tracer | Pulse Line |
+| :---: | :---: | :---: | :---: | :---: |
+| ![Ion Bloom](assets/wallpapers/electric-blue/ion-bloom.png) | ![Cold Fusion](assets/wallpapers/electric-blue/cold-fusion.png) | ![Glacial Vault](assets/wallpapers/electric-blue/glacial-vault.png) | ![Ray Tracer](assets/wallpapers/electric-blue/ray-tracer.png) | ![Pulse Line](assets/wallpapers/electric-blue/pulse-line.png) |
+
+| Data Rain | Vector Tunnel | Blue Shift | Abyss Relay | Static Crown |
+| :---: | :---: | :---: | :---: | :---: |
+| ![Data Rain](assets/wallpapers/electric-blue/data-rain.png) | ![Vector Tunnel](assets/wallpapers/electric-blue/vector-tunnel.png) | ![Blue Shift](assets/wallpapers/electric-blue/blue-shift.png) | ![Abyss Relay](assets/wallpapers/electric-blue/abyss-relay.png) | ![Static Crown](assets/wallpapers/electric-blue/static-crown.png) |
 
 ### Light and shadow
 
@@ -98,6 +130,14 @@ All 70 wallpapers are 1672 × 941 PNGs. Setup leaves your desktop background unc
 | :---: | :---: | :---: | :---: |
 | ![Night Drive](assets/wallpapers/light-and-shadow/night-drive.png) | ![Chrome Drift](assets/wallpapers/light-and-shadow/chrome-drift.png) | ![Eclipse](assets/wallpapers/light-and-shadow/eclipse.png) | ![Paper Giants](assets/wallpapers/light-and-shadow/paper-giants.png) |
 
+| Copper Hall | Projector | Blue Shutters | Single Note | Mist Beacon |
+| :---: | :---: | :---: | :---: | :---: |
+| ![Copper Hall](assets/wallpapers/light-and-shadow/copper-hall.png) | ![Projector](assets/wallpapers/light-and-shadow/projector.png) | ![Blue Shutters](assets/wallpapers/light-and-shadow/blue-shutters.png) | ![Single Note](assets/wallpapers/light-and-shadow/single-note.png) | ![Mist Beacon](assets/wallpapers/light-and-shadow/mist-beacon.png) |
+
+| Glass Pear | Velodrome | Empty Stage | Underpass | Ribbon Stair |
+| :---: | :---: | :---: | :---: | :---: |
+| ![Glass Pear](assets/wallpapers/light-and-shadow/glass-pear.png) | ![Velodrome](assets/wallpapers/light-and-shadow/velodrome.png) | ![Empty Stage](assets/wallpapers/light-and-shadow/empty-stage.png) | ![Underpass](assets/wallpapers/light-and-shadow/underpass.png) | ![Ribbon Stair](assets/wallpapers/light-and-shadow/ribbon-stair.png) |
+
 ### Jade and water
 
 | Lotus Passage | Willow Tea | Fern Creek | Sea Breeze |
@@ -107,6 +147,14 @@ All 70 wallpapers are 1672 × 941 PNGs. Setup leaves your desktop background unc
 | Meadow Bend | Root Spiral | Rain Garden | Firefly Ferry |
 | :---: | :---: | :---: | :---: |
 | ![Meadow Bend](assets/wallpapers/jade-and-water/meadow-bend.png) | ![Root Spiral](assets/wallpapers/jade-and-water/root-spiral.png) | ![Rain Garden](assets/wallpapers/jade-and-water/rain-garden.png) | ![Firefly Ferry](assets/wallpapers/jade-and-water/firefly-ferry.png) |
+
+| Glass Lagoon | Moss Steps | Turtle Drift | Floating Market | Reed Island |
+| :---: | :---: | :---: | :---: | :---: |
+| ![Glass Lagoon](assets/wallpapers/jade-and-water/glass-lagoon.png) | ![Moss Steps](assets/wallpapers/jade-and-water/moss-steps.png) | ![Turtle Drift](assets/wallpapers/jade-and-water/turtle-drift.png) | ![Floating Market](assets/wallpapers/jade-and-water/floating-market.png) | ![Reed Island](assets/wallpapers/jade-and-water/reed-island.png) |
+
+| Orchid Falls | Paddy Mirror | Sea Arch | Emerald Mill | Dragonfly Pool |
+| :---: | :---: | :---: | :---: | :---: |
+| ![Orchid Falls](assets/wallpapers/jade-and-water/orchid-falls.png) | ![Paddy Mirror](assets/wallpapers/jade-and-water/paddy-mirror.png) | ![Sea Arch](assets/wallpapers/jade-and-water/sea-arch.png) | ![Emerald Mill](assets/wallpapers/jade-and-water/emerald-mill.png) | ![Dragonfly Pool](assets/wallpapers/jade-and-water/dragonfly-pool.png) |
 
 ### Catppuccin Mocha
 
@@ -129,6 +177,14 @@ All 70 wallpapers are 1672 × 941 PNGs. Setup leaves your desktop background unc
 | Koi | Quiet Snow |
 | :---: | :---: |
 | ![Koi](assets/wallpapers/catppuccin-mocha/koi.png) | ![Quiet Snow](assets/wallpapers/catppuccin-mocha/quiet-snow.png) |
+
+| Peach Observatory | Synth Orchard | Velvet Rings | Mint Express | Cloud Fisher |
+| :---: | :---: | :---: | :---: | :---: |
+| ![Peach Observatory](assets/wallpapers/catppuccin-mocha/peach-observatory.png) | ![Synth Orchard](assets/wallpapers/catppuccin-mocha/synth-orchard.png) | ![Velvet Rings](assets/wallpapers/catppuccin-mocha/velvet-rings.png) | ![Mint Express](assets/wallpapers/catppuccin-mocha/mint-express.png) | ![Cloud Fisher](assets/wallpapers/catppuccin-mocha/cloud-fisher.png) |
+
+| Lavender Vinyl | Cosmic Jelly | Rooftop Radio | Sugar Peaks | Comet Garden |
+| :---: | :---: | :---: | :---: | :---: |
+| ![Lavender Vinyl](assets/wallpapers/catppuccin-mocha/lavender-vinyl.png) | ![Cosmic Jelly](assets/wallpapers/catppuccin-mocha/cosmic-jelly.png) | ![Rooftop Radio](assets/wallpapers/catppuccin-mocha/rooftop-radio.png) | ![Sugar Peaks](assets/wallpapers/catppuccin-mocha/sugar-peaks.png) | ![Comet Garden](assets/wallpapers/catppuccin-mocha/comet-garden.png) |
 
 ## Tech stack
 
